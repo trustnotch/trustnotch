@@ -1,0 +1,26 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: astral-sh/setup-uv@v7
+      - name: Install package and tools
+        run: |
+          uv venv --python 3.12
+          uv pip install -e . pytest==9.0.3 ruff==0.15.16 mypy==2.1.0
+      - name: Ruff lint
+        run: .venv/bin/ruff check .
+      - name: Ruff format check
+        run: .venv/bin/ruff format --check .
+      - name: Mypy
+        run: .venv/bin/mypy src
+      - name: Pytest
+        run: .venv/bin/pytest tests/ -q
