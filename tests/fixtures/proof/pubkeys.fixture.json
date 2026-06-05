@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "keys": [
+    {
+      "key_id": 1,
+      "public_key_b64": "+zrDFZGgzyAy3ARvoXmLlpKk6AsIHyv0M2K1Sgi5npc=",
+      "algorithm": "Ed25519",
+      "status": "active",
+      "valid_from": "2026-01-01T00:00:00Z",
+      "notes": "FIXTURE-ONLY test key. NOT a production key. Used solely to sign synthetic proof fixtures; never appears in the real pubkeys.json."
+    }
+  ]
+}

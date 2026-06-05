@@ -1,0 +1,45 @@
+{
+  "name": "neg_tampered_entry",
+  "description": "entry.content_hash mutated after the receipt and tree were built. Recomputing the leaf breaks both the receipt and the inclusion proof.",
+  "trusted_keys": "pubkeys.fixture.json",
+  "expected": {
+    "receipt": "fail",
+    "inclusion": "fail",
+    "anchor_structural": "na",
+    "reported_status": "pending"
+  },
+  "bundle": {
+    "version": {
+      "proof_format": 1,
+      "leaf_format": 1
+    },
+    "entry": {
+      "id": "019e7000-0000-7000-8000-00000000000a",
+      "account_id": "019e7000-0000-7000-8000-0000000000aa",
+      "content_hash": "9c43d7db6ca632d6a184103bd70f00f3c5f5b0d9bfbe66530b9dd26dd38be56b",
+      "created_at": "2026-05-20T12:00:00.100010Z"
+    },
+    "leaf_hash": "d621d6d2078a2f977f95dfb5862b61d8f4503cacd36bc700d03d53a98018778c",
+    "receipt": {
+      "signature": "aff228c91999953c7acbc69439646d31e323899c8ab0c2056c8c7f54308a57bb5d8f0d6264d95ba0ca2ec167dc9fe4fc88539fe8bddc2012bc9a392cffff8b0a",
+      "key_id": 1
+    },
+    "inclusion": {
+      "leaf_index": 1,
+      "tree_size": 4,
+      "merkle_root": "ccc6d5d10c126862cc39d0944e01e4bcd4389fa15c868eb697fbc5e4f8e68604",
+      "audit_path": [
+        "2b8b127a5a8a7ea473d0ebe416b26e829062a4f011db8aec5f20f4707f0d1aac",
+        "7584498307a11ea0d1f0e13fffeb2300ef39415c2b6f6d57c77daffcd293ba88"
+      ]
+    },
+    "anchor": {
+      "ots_status": "pending",
+      "bitcoin_block_height": null,
+      "bitcoin_block_hash": null,
+      "bitcoin_tx_id": null,
+      "confirmations": 0,
+      "ots_proof": null
+    }
+  }
+}

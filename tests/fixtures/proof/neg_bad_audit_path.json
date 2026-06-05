@@ -1,0 +1,46 @@
+{
+  "name": "neg_bad_audit_path",
+  "description": "First audit-path node corrupted; the reconstructed root no longer matches.",
+  "trusted_keys": "pubkeys.fixture.json",
+  "expected": {
+    "receipt": "pass",
+    "inclusion": "fail",
+    "anchor_structural": "na",
+    "reported_status": "pending"
+  },
+  "bundle": {
+    "version": {
+      "proof_format": 1,
+      "leaf_format": 1
+    },
+    "entry": {
+      "id": "019e7000-0000-7000-8000-00000000000c",
+      "account_id": "019e7000-0000-7000-8000-0000000000aa",
+      "content_hash": "46c836deb7d82e02ec8418a6eb4eebe3330a988de8ded5b6fbe47b82b7af5f49",
+      "created_at": "2026-05-20T12:00:00.100012Z"
+    },
+    "leaf_hash": "fa93da6a61ee5cc555872f7c6101a1bc4107e85e3254d57d80cd98cf448cc05c",
+    "receipt": {
+      "signature": "c33005e0759887ecf85bc84096780a764eade266de80fa1a8de1439d6c0235c90be79b962172d162a54897c7259950f2700a129d56b75175804d573df2876b0e",
+      "key_id": 1
+    },
+    "inclusion": {
+      "leaf_index": 3,
+      "tree_size": 7,
+      "merkle_root": "c1d6208fccfde0d2d2c111fa1f5e27afa9307023d4e31c3ed3d7183fce9eaf99",
+      "audit_path": [
+        "66ff4094e14fda7f54f01afddc7309f1a187e7b33405b6f37f8879403c44a42e",
+        "a552c9a84e816d43c9f96325f8dd17d11ece3e3f33f459a271a965431d74cfad",
+        "47faa628409ff12bcec4105a3ec0af474b051e671448c3947a8a4a7cb995685c"
+      ]
+    },
+    "anchor": {
+      "ots_status": "pending",
+      "bitcoin_block_height": null,
+      "bitcoin_block_hash": null,
+      "bitcoin_tx_id": null,
+      "confirmations": 0,
+      "ots_proof": null
+    }
+  }
+}

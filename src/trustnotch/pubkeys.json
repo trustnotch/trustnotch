@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "keys": [
+    {
+      "key_id": 1,
+      "public_key_b64": "DaR65DciMzcLewoQ+kEwCTz11fiws0HlulWiBzDF0xI=",
+      "algorithm": "Ed25519",
+      "status": "active",
+      "valid_from": "2026-05-17T00:00:00Z",
+      "notes": "Initial v1 receipt signing key, generated 2026-05-17."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "name": "single_leaf",
+  "description": "tree_size=1; audit_path is empty; leaf hash equals the root.",
+  "trusted_keys": "pubkeys.fixture.json",
+  "expected": {
+    "receipt": "pass",
+    "inclusion": "pass",
+    "anchor_structural": "na",
+    "reported_status": "pending"
+  },
+  "bundle": {
+    "version": {
+      "proof_format": 1,
+      "leaf_format": 1
+    },
+    "entry": {
+      "id": "019e7000-0000-7000-8000-000000000001",
+      "account_id": "019e7000-0000-7000-8000-0000000000aa",
+      "content_hash": "64a4d36b13498ea6cf04944d73f568f754a273144ca7db21f72d820dc307a4e1",
+      "created_at": "2026-05-20T12:00:00.100001Z"
+    },
+    "leaf_hash": "4af9fb0db94ec10735ba195b62eab21d0b4dd5783c8221d090e11366abf44ef4",
+    "receipt": {
+      "signature": "f6f92692b6976570602f05827897cc3d7262d78ecaee0363fd33bddfe1d26ae702a57b568845fa85e43578fdb9347f8fddb59b21f023a5cbe437b5643d973307",
+      "key_id": 1
+    },
+    "inclusion": {
+      "leaf_index": 0,
+      "tree_size": 1,
+      "merkle_root": "4af9fb0db94ec10735ba195b62eab21d0b4dd5783c8221d090e11366abf44ef4",
+      "audit_path": []
+    },
+    "anchor": {
+      "ots_status": "pending",
+      "bitcoin_block_height": null,
+      "bitcoin_block_hash": null,
+      "bitcoin_tx_id": null,
+      "confirmations": 0,
+      "ots_proof": null
+    }
+  }
+}

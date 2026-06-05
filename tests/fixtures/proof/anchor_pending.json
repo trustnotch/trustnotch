@@ -1,0 +1,46 @@
+{
+  "name": "anchor_pending",
+  "description": "Well-formed bundle with ots_proof=null / status=pending; Tier 3 is N/A.",
+  "trusted_keys": "pubkeys.fixture.json",
+  "expected": {
+    "receipt": "pass",
+    "inclusion": "pass",
+    "anchor_structural": "na",
+    "reported_status": "pending"
+  },
+  "bundle": {
+    "version": {
+      "proof_format": 1,
+      "leaf_format": 1
+    },
+    "entry": {
+      "id": "019e7000-0000-7000-8000-000000000005",
+      "account_id": "019e7000-0000-7000-8000-0000000000aa",
+      "content_hash": "a2d21bb4fe7ec2c9a285a844bd5468ad7891b9e06f4e8b64bffdd49e149d8899",
+      "created_at": "2026-05-20T12:00:00.100005Z"
+    },
+    "leaf_hash": "f6dee69a15782b8fc79f882c19f83795627643481307c71a8b13e9aa8274cfc3",
+    "receipt": {
+      "signature": "96720c1b70569def088609684edb95a3a2d363148cca0803a7e62b2e94aceaf70092300f5a0cdf109836e4431a88123ceffaebe9fcdd6ebc8715bf3cd7380c06",
+      "key_id": 1
+    },
+    "inclusion": {
+      "leaf_index": 2,
+      "tree_size": 5,
+      "merkle_root": "bbf8e190277bccf914ab0b0f3de8d88985636f00a95838e9834a117035f50cf1",
+      "audit_path": [
+        "abbeeb440fc189ba2b9cb15534b8bf2e5d78fa9b7f497dc39747c302550c1a40",
+        "65a9384a3d3f6c30d5b9c1b6483c177d735fa90f95ff58093a43094544c5b4ab",
+        "323294dc2b67dffede6cb11774e7076d661d43073f7985e47346d17dc1f4e901"
+      ]
+    },
+    "anchor": {
+      "ots_status": "pending",
+      "bitcoin_block_height": null,
+      "bitcoin_block_hash": null,
+      "bitcoin_tx_id": null,
+      "confirmations": 0,
+      "ots_proof": null
+    }
+  }
+}

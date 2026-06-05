@@ -1,0 +1,45 @@
+{
+  "name": "neg_bad_receipt",
+  "description": "One byte of the receipt signature flipped; inclusion is untouched.",
+  "trusted_keys": "pubkeys.fixture.json",
+  "expected": {
+    "receipt": "fail",
+    "inclusion": "pass",
+    "anchor_structural": "na",
+    "reported_status": "pending"
+  },
+  "bundle": {
+    "version": {
+      "proof_format": 1,
+      "leaf_format": 1
+    },
+    "entry": {
+      "id": "019e7000-0000-7000-8000-00000000000b",
+      "account_id": "019e7000-0000-7000-8000-0000000000aa",
+      "content_hash": "ac0b249e3643f8515553b86a3ee18a5a933da467aa50a3fb4fc63d9a310a3d53",
+      "created_at": "2026-05-20T12:00:00.100011Z"
+    },
+    "leaf_hash": "5b4735c0a46e2381ccbec2562577adf34f5ddaa94cffd642a1628bad8655b48d",
+    "receipt": {
+      "signature": "a759f06b4e4b5c4da58b408757730ee541b4454b492934bf192e30e292d71478b620071c7e382b1003a4e6d7dd672982830d4061243cc13a48a9ecc7133e4c00",
+      "key_id": 1
+    },
+    "inclusion": {
+      "leaf_index": 1,
+      "tree_size": 4,
+      "merkle_root": "bdc72149d4c66060ec426039d448bb59e0ec70927f3e52e6d50eda1b3539e5de",
+      "audit_path": [
+        "cb49cf8447204ff7b711d03dacdb9332cd7253538db2502e0299719aabe33ee7",
+        "3781d3d3e7e6a499500815419b614a4b1185c9bdda97154fac325a7bc66d3dd1"
+      ]
+    },
+    "anchor": {
+      "ots_status": "pending",
+      "bitcoin_block_height": null,
+      "bitcoin_block_hash": null,
+      "bitcoin_tx_id": null,
+      "confirmations": 0,
+      "ots_proof": null
+    }
+  }
+}

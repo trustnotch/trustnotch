@@ -1,0 +1,46 @@
+{
+  "name": "multi_leftmost",
+  "description": "7-leaf tree, leaf at index 0.",
+  "trusted_keys": "pubkeys.fixture.json",
+  "expected": {
+    "receipt": "pass",
+    "inclusion": "pass",
+    "anchor_structural": "na",
+    "reported_status": "pending"
+  },
+  "bundle": {
+    "version": {
+      "proof_format": 1,
+      "leaf_format": 1
+    },
+    "entry": {
+      "id": "019e7000-0000-7000-8000-000000000002",
+      "account_id": "019e7000-0000-7000-8000-0000000000aa",
+      "content_hash": "abe16e044a67efdd9d2efc0edc10157d1b6cc3ad9ab63ebd8dc7c81d10fd5d5b",
+      "created_at": "2026-05-20T12:00:00.100002Z"
+    },
+    "leaf_hash": "e58857c2e48db0e5389a01306126aa3c05f3cca566ec2ec4f2796fff4980c174",
+    "receipt": {
+      "signature": "989066d62008f352ce767a5c5710e0621cbc357692c8440cf985ef4f53eb39902df242864905251850a8aafb5602c03dce1fcc37c63aa16634d5e8eade650f07",
+      "key_id": 1
+    },
+    "inclusion": {
+      "leaf_index": 0,
+      "tree_size": 7,
+      "merkle_root": "56ffd5de67dff5f15afcd1c15b2854302d17408f27beb951669488960949403c",
+      "audit_path": [
+        "1a228c96a4370828a8246e2bf12d35293fc581866b5a3c829fbd70fe845bd4c8",
+        "6a82af1cbaa393fc08c00270eb0e36ba70b88e293d5929ddf462d410a660e134",
+        "31b26c2708dffac27314a01f52c1baa53a5839a0f62ac61f676fc6bb6bb52a44"
+      ]
+    },
+    "anchor": {
+      "ots_status": "pending",
+      "bitcoin_block_height": null,
+      "bitcoin_block_hash": null,
+      "bitcoin_tx_id": null,
+      "confirmations": 0,
+      "ots_proof": null
+    }
+  }
+}
