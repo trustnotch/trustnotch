@@ -31,6 +31,14 @@ trustnotch verify [--keys PATH | --offline] [--json] BUNDLE
 
 It prints each tier's status; add `--json` for a structured result.
 
+### Exit codes
+
+- `0` -- verified: no tier failed. Tiers reported `na` (the receipt tier under `--offline`, or anchoring not yet on Bitcoin) are not failures.
+- `1` -- not verified: at least one tier failed (`receipt`, `inclusion`, or `anchor_structural`).
+- `2` -- input error: the bundle could not be read or is not a proof bundle.
+
+A pipeline that gates on `trustnotch verify bundle.json` therefore rejects a bundle whose anchoring proof does not parse, under both the default and `--offline` modes.
+
 ## Library
 
 ```python
